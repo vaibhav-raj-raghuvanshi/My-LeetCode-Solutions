@@ -1,11 +1,11 @@
 
 class Solution {
 public:
-    vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
+    vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& op) {
         unordered_map<int, int> mp;
-        for(int i = operations.size() - 1; i >= 0 ; i--){
-            int x = operations[i][0];
-            int y = operations[i][1];
+        for(int i = op.size() - 1; i >= 0 ; i--){
+            int x = op[i][0];
+            int y = op[i][1];
             if(mp.count(y)){
                 mp[x] = mp[y];
             }else{
